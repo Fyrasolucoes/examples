@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fyra Engenharia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">Fyra</div>
+      <nav class="navigation" aria-label="Navegação principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">
+          <span class="sr-only">Abrir menu</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="menu" class="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#quem-somos">Quem Somos</a></li>
+          <li><a href="#calculadora">Calculadora</a></li>
+          <li><a href="#orcamento">Faça seu Orçamento</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <p class="tag">Transformando ideias em espaços inteligentes</p>
+          <h1>Projetos completos para cada etapa da sua obra</h1>
+          <p>
+            Somos especialistas em engenharia, arquitetura e gestão de projetos. Da
+            concepção à execução, cuidamos de todos os detalhes para que você tenha
+            uma experiência tranquila.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#orcamento">Faça seu orçamento</a>
+            <a class="button secondary" href="#quem-somos">Conheça a Fyra</a>
+          </div>
+        </div>
+        <div class="hero-image" role="presentation" aria-hidden="true"></div>
+      </section>
+
+      <section id="quem-somos" class="section about">
+        <div class="section-header">
+          <h2>Quem Somos</h2>
+          <p>
+            A Fyra é formada por um time multidisciplinar de engenheiros, arquitetos
+            e especialistas em gestão que somam mais de 15 anos de experiência.
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="card">
+            <h3>Metodologia integrada</h3>
+            <p>
+              Utilizamos metodologias ágeis e BIM para antecipar riscos, otimizar
+              investimentos e garantir entregas dentro do prazo.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Equipe especialista</h3>
+            <p>
+              Nossa equipe acompanha todas as etapas do projeto, oferecendo
+              consultoria técnica completa para decisões mais assertivas.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Impacto sustentável</h3>
+            <p>
+              Projetamos soluções que reduzem desperdícios, priorizam eficiência
+              energética e valorizam espaços para quem vive neles.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="calculadora" class="section calculator">
+        <div class="section-header">
+          <h2>Calculadora de investimento</h2>
+          <p>
+            Estime o investimento da sua obra em segundos. Ajuste os valores de acordo
+            com a sua realidade para ter uma visão inicial do orçamento.
+          </p>
+        </div>
+        <form class="calculator-form" aria-label="Calculadora de investimento">
+          <div class="input-group">
+            <label for="area">Área do projeto (m²)</label>
+            <input type="number" id="area" name="area" min="0" value="120" />
+          </div>
+          <div class="input-group">
+            <label for="custo-material">Custo por m² (materiais)</label>
+            <input
+              type="number"
+              id="custo-material"
+              name="custo-material"
+              min="0"
+              value="950"
+            />
+          </div>
+          <div class="input-group">
+            <label for="custo-equipe">Custo por m² (mão de obra)</label>
+            <input
+              type="number"
+              id="custo-equipe"
+              name="custo-equipe"
+              min="0"
+              value="420"
+            />
+          </div>
+          <div class="input-group">
+            <label for="contingencia">Contingência (%)</label>
+            <input
+              type="number"
+              id="contingencia"
+              name="contingencia"
+              min="0"
+              max="100"
+              value="10"
+            />
+          </div>
+          <button type="button" class="button primary" id="calcular">Calcular</button>
+        </form>
+        <div class="calculator-result" role="status" aria-live="polite">
+          <h3>Estimativa total</h3>
+          <p class="value">R$ 0,00</p>
+          <p class="note">
+            Este valor é uma estimativa inicial. Entre em contato com a nossa equipe
+            para receber um orçamento detalhado e personalizado.
+          </p>
+        </div>
+      </section>
+
+      <section id="orcamento" class="section contact">
+        <div class="section-header">
+          <h2>Faça seu orçamento</h2>
+          <p>
+            Responda algumas perguntas e nossa equipe retornará com um orçamento
+            personalizado em até 24h úteis.
+          </p>
+        </div>
+        <form class="contact-form">
+          <div class="input-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" required />
+          </div>
+          <div class="input-group">
+            <label for="email">E-mail profissional</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="input-group">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" />
+          </div>
+          <div class="input-group">
+            <label for="tipo">Tipo de projeto</label>
+            <select id="tipo" name="tipo" required>
+              <option value="">Selecione</option>
+              <option value="residencial">Residencial</option>
+              <option value="comercial">Comercial</option>
+              <option value="corporativo">Corporativo</option>
+              <option value="industrial">Industrial</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="descricao">Descreva sua necessidade</label>
+            <textarea id="descricao" name="descricao" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="button primary">Enviar proposta</button>
+        </form>
+        <div class="contact-details">
+          <h3>Preferiu falar com a gente?</h3>
+          <ul>
+            <li><strong>Telefone:</strong> (11) 4000-2233</li>
+            <li><strong>E-mail:</strong> contato@fyraengenharia.com</li>
+            <li><strong>Endereço:</strong> Rua Projetos, 450 - São Paulo/SP</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="ano-atual"></span> Fyra Engenharia. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
